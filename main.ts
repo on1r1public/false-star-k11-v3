@@ -27,8 +27,10 @@ const DOSSIER_CAPS = {
 };
 
 function handIn() {
-  rmSync(outputDir, { recursive: true, force: true });
   mkdirSync(outputDir, { recursive: true });
+  rmSync(join(outputDir, 'game'), { recursive: true, force: true });
+  rmSync(join(outputDir, 'screenshots'), { recursive: true, force: true });
+  rmSync(join(outputDir, 'dossier.json'), { force: true });
   cpSync(join(repoRoot, 'game'), join(outputDir, 'game'), { recursive: true });
   cpSync(join(repoRoot, 'screenshots'), join(outputDir, 'screenshots'), {
     recursive: true,
