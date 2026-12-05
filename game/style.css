@@ -1,0 +1,38 @@
+/* 《伪星 K-11》 page shell: a dark bridge around one 1280x720 canvas. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #05030f;
+  color: #d9ccff;
+  font-family: "Noto Sans SC", "PingFang SC", sans-serif;
+}
+
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 18px 0;
+  box-sizing: border-box;
+}
+
+#game {
+  width: min(1280px, 96vw);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #070414;
+  border: 1px solid rgba(178, 132, 255, 0.4);
+  border-radius: 10px;
+  box-shadow: 0 0 60px rgba(124, 58, 237, 0.35);
+}
+
+#fallback {
+  max-width: 900px;
+  margin: 0 16px;
+  font-size: 13px;
+  line-height: 1.7;
+  color: #8f83b8;
+  text-align: center;
+}
